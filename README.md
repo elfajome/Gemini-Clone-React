@@ -56,7 +56,7 @@ This project simulates a conversational AI assistant, providing users with a cle
 ---
 
 🌐 **Live Demo**  
-👉 https://elfajome.github.io/Gemini-Clone-React/
+👉 https://ibrahim-farouk.github.io/Gemini-Clone-React/
 
 ---
 
